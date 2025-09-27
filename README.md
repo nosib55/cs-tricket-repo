@@ -22,7 +22,7 @@ useState একটি ভ্যারিয়েবল এবং সেটিক�
 
 
 4// How can you share state between components in React?
-
+ans:
 React-এ একাধিক কম্পোনেন্টের মধ্যে state শেয়ার করার জন্য বিভিন্ন উপায় আছে:
 
 Props ব্যবহার করে → parent থেকে child কম্পোনেন্টে state পাঠানো হয়।
@@ -35,4 +35,5 @@ State Management Libraries → যেমন Redux, Zustand ইত্যাদি
 
 
 5///How is event handling done in React?
+ans:
 React-এ event handling অনেকটা HTML এর event handling এর মতো, তবে এখানে event handler গুলো camelCase ফরম্যাটে লেখা হয় এবং JSX এর ভেতরে ফাংশন হিসেবে ব্যবহার করা হয়।
