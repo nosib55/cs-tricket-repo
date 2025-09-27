@@ -14,6 +14,7 @@ State হলো একটি কম্পোনেন্টের ভেতর�
 Props হলো parent কম্পোনেন্ট থেকে child কম্পোনেন্টে পাঠানো ডাটা।
 
 3//What is the useState hook, and how does it work?
+ans:
 useState হলো React এর একটি Hook যা ফাংশনাল কম্পোনেন্টে state তৈরি ও ম্যানেজ করতে ব্যবহার করা হয়।
 
 useState একটি ভ্যারিয়েবল এবং সেটিকে আপডেট করার জন্য একটি ফাংশন দেয়।
